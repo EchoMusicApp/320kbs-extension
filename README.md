@@ -13,11 +13,6 @@
   <a href="https://support.iad1tya.cyou">Support</a>
 </p>
 
-<p align="center">
-  <img src="https://img.shields.io/github/stars/EchoMusicApp/320kbs-extension?style=flat" alt="GitHub stars">
-  <img src="https://img.shields.io/github/license/EchoMusicApp/320kbs-extension?style=flat" alt="License: MIT">
-  <img src="https://img.shields.io/badge/audio-up%20to%20320%20kbps-orange?style=flat" alt="Audio: up to 320 kbps">
-</p>
 
 ---
 
